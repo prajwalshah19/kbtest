@@ -1,0 +1,4 @@
+kbtest
+reports/
+*.dSYM/
+.DS_Store
